@@ -1,4 +1,3 @@
--- CSCI 341 Assignment 3 - PostgreSQL schema (no percent signs on purpose: script runs via exec_driver_sql)
 DROP VIEW IF EXISTS accepted_paper_schedule;
 DROP TABLE IF EXISTS review, paper_version, paper_author, paper_keyword, paper,
   conference_session, track, conference_reviewer, conference_host, conference,
