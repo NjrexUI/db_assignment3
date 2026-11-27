@@ -1,3 +1,0 @@
-Video: <GOOGLE DRIVE LINK>
-Application URL: <RENDER URL>
-Demo credentials: none required (no authentication)
